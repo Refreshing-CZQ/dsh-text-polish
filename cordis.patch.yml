@@ -1,0 +1,6 @@
+# 本插件不自带配置：skillDir 默认 ~/.agents/skills/text-polish，
+# recordsDir 默认 ~/.dsh/text-polish-records，需要改就装完后在 profile 的
+# cordis.patch.yml 里按 id 覆盖。
+- insert:
+    - id: text-polish
+      name: dsh-text-polish

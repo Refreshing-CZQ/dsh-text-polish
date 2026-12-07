@@ -1,0 +1,48 @@
+{
+  "name": "dsh-text-polish",
+  "version": "1.1.0",
+  "description": "DeepSeek Harness 侧栏「语言打磨」面板：粘一段要发出去的中文话术，按 text-polish skill 的规则库改一版，另有一栏选填的期望/背景，改完随手提意见并落盘沉淀。",
+  "type": "module",
+  "author": "zching_chen_",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Refreshing-CZQ/dsh-text-polish.git"
+  },
+  "homepage": "https://github.com/Refreshing-CZQ/dsh-text-polish#readme",
+  "bugs": {
+    "url": "https://github.com/Refreshing-CZQ/dsh-text-polish/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "text-polish",
+    "writing",
+    "chinese"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}
